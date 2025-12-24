@@ -1,0 +1,7 @@
+{
+  "check_interval_seconds": 60,
+  "ntfy_topic": "sfp-monitor",
+  "ntfy_server": "https://ntfy.sh",
+  "alert_cooldown_minutes": 15,
+  "enable_whatsapp": true
+}
